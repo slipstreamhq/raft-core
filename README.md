@@ -1,4 +1,4 @@
-# `raft-core`
+# `raft-fsm`
 
 > [!WARNING]
 > **NB: Beta software — use with caution.** This crate is in beta and under active development; public APIs and interfaces may change without further notice prior to `1.0`.
@@ -25,7 +25,7 @@ Pure-Rust, runtime-agnostic, **`#![no_std]` + `alloc`**, **zero-dependency** san
 ## Quick Start
 
 ```rust
-use raft_core::{Instant, RaftConfig, RaftNode, StateMachine};
+use raft_fsm::{Instant, RaftConfig, RaftNode, StateMachine};
 
 #[derive(Clone, Default)]
 struct CounterSm(u64);
